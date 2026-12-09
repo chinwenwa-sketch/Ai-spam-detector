@@ -1,0 +1,6 @@
+scikit-learn
+Pandas 
+Matplotlib
+Numpy
+Streamlit
+Joblib
