@@ -70,7 +70,7 @@ filenames consistent with the paths used in the application code.
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://spam-detector-machine.streamlit.app/
 
 2. Open the project folder
 
